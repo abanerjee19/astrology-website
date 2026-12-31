@@ -1,50 +1,16 @@
-AstroWeb - Full-Stack Astrology Application
-A modern, responsive web application designed to provide personalized astrological insights, daily horoscopes, and compatibility analysis.
+# React + Vite
 
-Tech Stack
-Frontend
-React
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-HTML5 / CSS3
+Currently, two official plugins are available:
 
-Backend- Node.js
-Express
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Database
-MongoDB
+## React Compiler
 
-Features
-Daily Horoscopes: Accurate daily predictions based on zodiac signs.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-Compatibility Matcher: Compare charts to see relationship synergy.
+## Expanding the Oxlint configuration
 
-User Profiles: Save favorite readings and specific chart details.
-
-Setup Instructions
-Prerequisites
-Make sure you have Node.js and MongoDB installed on your machine.
-
-Installation
-Clone the repository:
-
-Bash
-git clone https://github.com/abanerjee19/astrology-website.git
-Navigate to the project directory and install dependencies for both server and client:
-
-Bash
-cd astrology-website
-npm install
-# If you have separate client/server folders
-cd client && npm install
-cd ../server && npm install
-Set up your environment variables:
-Create a .env file in the server directory and add your MongoDB URI.
-
-Code snippet
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-Running the Application
-Start the server and client concurrently:
-
-Bash
-npm run dev
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
